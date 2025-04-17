@@ -1,0 +1,1 @@
+This is a wiki for Hugo Modules from GetHugoThemes. The purpose of this wiki is to centralize the documentation of each module so it can be scrapped and used by LLMs such as Cursor to be fed as docs.
