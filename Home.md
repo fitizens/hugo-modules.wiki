@@ -1,4 +1,3 @@
-<h1 align=center> 🔥 Exclusive Hugo Modules (30+ modules)</h1>  
 <p align=center>Power up your Hugo website with 30+ robust Hugo modules. We developed these exclusive Hugo modules to enhance our Hugo themes and now we're making them open source for the community </p>
 
 ## ⚡ List of Modules
@@ -60,26 +59,6 @@ Explore our 30+ Hugo modules and use them for your own projects for free. Check 
 Our 'Exclusive Hugo Modules' are a set of custom-built Hugo modules that were originally developed to enhance the functionality of our themes and serve our clients' projects. We found that by leveraging these modules, we were able to save a lot of time and effort. After continuously developing these modules, they have become more mature and powerful.
 
 We believe in the power of open source software and in contributing back to the community. That's why we decided to make our amazing tool available to everyone. We welcome feedback, suggestions, and contributions from the community to help us improve and expand this project over time.
-
-## 🐞 Reporting Issues
-
-We use GitHub Issues as the official bug tracker for our Hugo Modules. Before submitting a report, please search [existing issues](https://github.com/gethugothemes/hugo-modules/issues) to see if your problem or idea has already been addressed. If not, feel free to [open a new issue](https://github.com/gethugothemes/hugo-modules/issues).
-
-## 🪴 Contributing Code to Hugo Modules
-
-We welcome contributions from the community to help us improve and expand this project. If you would like to contribute code to Hugo Modules, please follow these steps:
-
-1. Fork this repo.
-2. Make your changes.
-4. Submit a pull request to the main branch.
-
-## 🚀 Our Hugo Modules Powered Themes
-
-| [![Bigspring](https://demo.gethugothemes.com/thumbnails/bigspring.png)](https://gethugothemes.com/products/bigspring/) | [![Reader](https://demo.gethugothemes.com/thumbnails/reader.png)](https://gethugothemes.com/products/reader/) | [![Agico](https://demo.gethugothemes.com/thumbnails/agico.png)](https://gethugothemes.com/products/agico/) |
-|:---:|:---:|:---:|
-| **Bigspring** | **Reader** | **Agico** |
-| [![Logbook](https://demo.gethugothemes.com/thumbnails/logbook.png)](https://gethugothemes.com/products/logbook/) | [![Copper](https://demo.gethugothemes.com/thumbnails/copper.png)](https://gethugothemes.com/products/copper/) | [![Mega-Bundle-HUGO](https://demo.gethugothemes.com/thumbnails/bundle.png?)](https://gethugothemes.com/bundle/?utm_source=hugo_modules_github&utm_medium=referral&utm_campaign=github_theme_readme) |
-| **Logbook** |  **Copper** | **60+ Themes Bundle** |
 
 ## 📝 License
 
